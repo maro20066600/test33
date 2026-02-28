@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+    body {
+        background-color: #F8FAFC;
+        color: #0F172A;
+        font-family: 'Cairo', sans-serif;
+    }
+}
